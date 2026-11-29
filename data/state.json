@@ -1,6 +1,6 @@
 {
   "https://weebsrus.com/": {
-    "ts": "2026-11-29T02:27:36+00:00",
+    "ts": "2026-11-29T10:52:23+00:00",
     "shop": "Weebs 'R Us (Maastricht)",
     "region": "maastricht",
     "games": [
@@ -17,11 +17,11 @@
     "prices": [],
     "error": null,
     "changes": [
-      "inhoud gewijzigd"
+      "geen wijziging"
     ]
   },
   "https://weebsrus.nl/": {
-    "ts": "2026-11-29T02:27:36+00:00",
+    "ts": "2026-11-29T10:52:23+00:00",
     "shop": "Weebs 'R Us (Maastricht)",
     "region": "maastricht",
     "games": [
@@ -38,11 +38,11 @@
     "prices": [],
     "error": null,
     "changes": [
-      "inhoud gewijzigd"
+      "geen wijziging"
     ]
   },
   "https://catchyourcards.nl/pokemon/": {
-    "ts": "2026-11-29T02:27:36+00:00",
+    "ts": "2026-11-29T10:52:23+00:00",
     "shop": "CatchYourCards",
     "region": "nl-online",
     "games": [
@@ -63,7 +63,7 @@
     ]
   },
   "https://catchyourcards.nl/pokemon/booster-packs/": {
-    "ts": "2026-11-29T02:27:36+00:00",
+    "ts": "2026-11-29T10:52:23+00:00",
     "shop": "CatchYourCards",
     "region": "nl-online",
     "games": [
@@ -84,7 +84,7 @@
     ]
   },
   "https://catchyourcards.nl/pokemon/booster-bundle/": {
-    "ts": "2026-11-29T02:27:36+00:00",
+    "ts": "2026-11-29T10:52:23+00:00",
     "shop": "CatchYourCards",
     "region": "nl-online",
     "games": [
@@ -105,7 +105,7 @@
     ]
   },
   "https://catchyourcards.nl/onepiece/": {
-    "ts": "2026-11-29T02:27:36+00:00",
+    "ts": "2026-11-29T10:52:23+00:00",
     "shop": "CatchYourCards",
     "region": "nl-online",
     "games": [
@@ -126,7 +126,7 @@
     ]
   },
   "https://tcgcompany.nl/pokemon-booster-box/": {
-    "ts": "2026-11-29T02:27:36+00:00",
+    "ts": "2026-11-29T10:52:23+00:00",
     "shop": "TCG Company",
     "region": "nl-online",
     "games": [
@@ -143,11 +143,11 @@
     "prices": [],
     "error": null,
     "changes": [
-      "inhoud gewijzigd"
+      "geen wijziging"
     ]
   },
   "https://tcgcompany.nl/one-piece/": {
-    "ts": "2026-11-29T02:27:36+00:00",
+    "ts": "2026-11-29T10:52:23+00:00",
     "shop": "TCG Company",
     "region": "nl-online",
     "games": [
@@ -164,11 +164,11 @@
     "prices": [],
     "error": null,
     "changes": [
-      "inhoud gewijzigd"
+      "geen wijziging"
     ]
   },
   "https://www.debroergrot.nl/": {
-    "ts": "2026-11-29T02:27:36+00:00",
+    "ts": "2026-11-29T10:52:23+00:00",
     "shop": "De Broergrot",
     "region": "nl-online",
     "games": [
@@ -178,8 +178,8 @@
     "ok": true,
     "status": 200,
     "title": "",
-    "content_hash": "09f3431d5159100e",
-    "char_count": 109049,
+    "content_hash": "46f238b7a3167ebf",
+    "char_count": 99307,
     "price_count": 0,
     "prices": [],
     "error": null,
@@ -188,7 +188,7 @@
     ]
   },
   "https://www.tcg-cards.nl/": {
-    "ts": "2026-11-29T02:27:36+00:00",
+    "ts": "2026-11-29T10:52:23+00:00",
     "shop": "TCG Cards",
     "region": "nl-online",
     "games": [
@@ -199,8 +199,8 @@
     "ok": true,
     "status": 200,
     "title": "",
-    "content_hash": "d40b4adb0f09476e",
-    "char_count": 43616,
+    "content_hash": "aae542f985736971",
+    "char_count": 42064,
     "price_count": 0,
     "prices": [],
     "error": null,
@@ -209,7 +209,7 @@
     ]
   },
   "https://www.bescards.com/pokemon-booster-box/": {
-    "ts": "2026-11-29T02:27:36+00:00",
+    "ts": "2026-11-29T10:52:23+00:00",
     "shop": "BES Cards",
     "region": "nl-online",
     "games": [
@@ -219,8 +219,8 @@
     "ok": true,
     "status": 200,
     "title": "",
-    "content_hash": "c611ad84008c3762",
-    "char_count": 80786,
+    "content_hash": "48626f4d13e43cff",
+    "char_count": 82524,
     "price_count": 0,
     "prices": [],
     "error": null,
@@ -229,7 +229,7 @@
     ]
   },
   "https://www.pkmwinkel.nl/collections/booster-box": {
-    "ts": "2026-11-29T02:27:36+00:00",
+    "ts": "2026-11-29T10:52:23+00:00",
     "shop": "PKM Winkel",
     "region": "nl-online",
     "games": [
@@ -239,8 +239,8 @@
     "ok": true,
     "status": 200,
     "title": "",
-    "content_hash": "c9fa395e6d3b0211",
-    "char_count": 61111,
+    "content_hash": "44ca33705f92521b",
+    "char_count": 61118,
     "price_count": 0,
     "prices": [],
     "error": null,
@@ -249,7 +249,7 @@
     ]
   },
   "https://www.tcgreus.nl/": {
-    "ts": "2026-11-29T02:27:36+00:00",
+    "ts": "2026-11-29T10:52:23+00:00",
     "shop": "TCG Reus",
     "region": "nl-online",
     "games": [
@@ -260,8 +260,8 @@
     "ok": true,
     "status": 200,
     "title": "",
-    "content_hash": "d687db84066c5c7a",
-    "char_count": 66041,
+    "content_hash": "36efc62c8c0b6fe0",
+    "char_count": 79338,
     "price_count": 0,
     "prices": [],
     "error": null,
@@ -270,7 +270,7 @@
     ]
   },
   "https://tcgjapan.nl/nl/": {
-    "ts": "2026-11-29T02:27:36+00:00",
+    "ts": "2026-11-29T10:52:23+00:00",
     "shop": "TCG Japan",
     "region": "nl-online",
     "games": [
@@ -280,8 +280,8 @@
     "ok": true,
     "status": 200,
     "title": "",
-    "content_hash": "4b88d2540eb56ee0",
-    "char_count": 4036,
+    "content_hash": "a4fa27dd89433d23",
+    "char_count": 4705,
     "price_count": 0,
     "prices": [],
     "error": null,
